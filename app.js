@@ -56,7 +56,7 @@ const dots = tour.querySelector('.dots');
 let currentSlide = 0;
 const selectors = slides.map((slide, index) => {
   const button = document.createElement('button');
-  button.setAttribute('aria-label', slide.querySelector('figcaption').textContent);
+  button.setAttribute('aria-label', slide.querySelector('figcaption span').textContent);
   button.addEventListener('click', () => showSlide(index));
   dots.append(button);
   return button;

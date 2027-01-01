@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PressMini PDF for Mac · Wireframe</title>
-  <link rel="stylesheet" href="styles.css?v=5">
-  <script src="app.js?v=3" defer></script>
+  <title>PressMini PDF for Mac · Compress PDF, JPG, and PNG files for a 1 MB limit</title>
+  <meta name="description" content="PressMini PDF helps you get PDF, JPG, and PNG files under 1 MB on your Mac without uploading them.">
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="app.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip" href="#overview">Skip to overview</a>
@@ -28,7 +29,7 @@
         <!-- Replace the empty icon slots with the final app icon. -->
         <div class="app-icon placeholder" aria-hidden="true"></div>
         <h1 id="name">PressMini PDF</h1>
-        <p>Compress Your Files to under 1 MB.</p>
+        <p><span>Get your files under 1 MB</span> without uploads.</p>
         <div class="actions">
           <a class="pill secondary" href="#walkthrough">How it works
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg>
@@ -51,28 +52,40 @@
                 <div class="toolbar">PressMini PDF</div>
                 <div class="placeholder screen"><span>Screenshot 01</span></div>
               </div>
-              <figcaption>Choose Files</figcaption>
+              <figcaption>
+                <span>Choose your files</span>
+                <p>Drag PDF, JPG, and PNG files into PressMini, or add a folder.</p>
+              </figcaption>
             </figure>
             <figure hidden>
               <div class="window" aria-hidden="true">
                 <div class="toolbar">PressMini PDF</div>
                 <div class="placeholder screen"><span>Screenshot 02</span></div>
               </div>
-              <figcaption>Compress</figcaption>
+              <figcaption>
+                <span>Compress your files</span>
+                <p>PressMini compresses each file with a target size of under 1 MB.</p>
+              </figcaption>
             </figure>
             <figure hidden>
               <div class="window" aria-hidden="true">
                 <div class="toolbar">PressMini PDF</div>
                 <div class="placeholder screen"><span>Screenshot 03</span></div>
               </div>
-              <figcaption>Save Copies</figcaption>
+              <figcaption>
+                <span>Save your smaller files</span>
+                <p>Choose where to save the copies. Your originals stay untouched.</p>
+              </figcaption>
             </figure>
             <figure hidden>
               <div class="window" aria-hidden="true">
                 <div class="toolbar">PressMini PDF</div>
                 <div class="placeholder screen"><span>Screenshot 04</span></div>
               </div>
-              <figcaption>Show in Finder</figcaption>
+              <figcaption>
+                <span>Show in Finder</span>
+                <p>Open the folder where you saved your compressed files.</p>
+              </figcaption>
             </figure>
           </div>
           <button class="circle next" aria-label="Next step">
@@ -85,31 +98,32 @@
 
     <section class="wrap block" id="features" aria-labelledby="features-heading">
       <h2 id="features-heading">Features</h2>
+      <p class="description"></p>
       <div class="feature-grid">
         <div class="choices">
           <details name="feature" open>
-            <summary>Compress PDFs, keep your text</summary>
-            <p>You can still select and copy text in the smaller PDF. PressMini checks that the text matches the original before you save.</p>
+            <summary>Get your files under 1 MB</summary>
+            <p>Compress PDF, JPG, and PNG files on your Mac without uploading them anywhere. PressMini works even when you’re offline.</p>
           </details>
           <details name="feature">
             <summary>Right from Finder</summary>
-            <p>Right-click one or more files in Finder and choose Quick Actions → Compress with PressMini. Each copy appears in the same folder as the original.</p>
+            <p>Right-click your files in Finder and choose Quick Actions → Compress with PressMini. You’ll find each smaller copy next to the original.</p>
           </details>
           <details name="feature">
-            <summary>Preview before you save</summary>
-            <p>When you compress a single JPEG, you can preview the result and zoom in to 200% to check details like the date on a certificate.</p>
+            <summary>Select and copy text</summary>
+            <p>You can still select and copy text after compression. PressMini checks that the text matches your original PDF.</p>
           </details>
           <details name="feature">
             <summary>Compress multiple files at once</summary>
-            <p>Drag files or folders into PressMini. Track their progress, then save all the smaller copies in one folder.</p>
+            <p>Compress up to 50 files at a time. You can mix PDF, JPG, and PNG files or drag in an entire folder.</p>
           </details>
           <details name="feature">
-            <summary>Your files stay on your Mac</summary>
-            <p>Compress personal documents and photos offline. PressMini works on your Mac without uploading your files.</p>
+            <summary>Preview before you save</summary>
+            <p>When you compress a single JPG or PNG file, you can zoom in before saving to check details like the date on a certificate.</p>
           </details>
         </div>
         <div class="feature-preview" aria-hidden="true">
-          <div class="placeholder screen"><span>Compress PDFs, keep your text</span></div>
+          <div class="placeholder screen"><span>Get your files under 1 MB</span></div>
         </div>
       </div>
     </section>
@@ -118,28 +132,32 @@
       <h2 id="faq-heading">FAQ</h2>
       <div class="questions">
         <details>
-          <summary>What files can I compress?</summary>
-          <p>You can compress PDFs up to 10 MB and JPG or JPEG images up to 20 MB each. For PDFs, make sure you can select the text.</p>
+          <summary>Do you upload my files?</summary>
+          <p>No. PressMini compresses your files right on your Mac. It never sends your documents or photos to our servers.</p>
         </details>
         <details>
           <summary>Can PressMini get every file under 1 MB?</summary>
-          <p>Not always. PressMini lets you know if it can’t get a file under 1 MB without changing the PDF text or reducing image quality too much.</p>
+          <p>Not always. PressMini aims to get each file under 1 MB while keeping your PDF text intact and your images clear. If it can’t reach that size, it’ll let you know.</p>
         </details>
         <details>
           <summary>Do I need an internet connection?</summary>
-          <p>You only need an internet connection to download the app. After that, you can compress files offline on your Mac.</p>
+          <p>Only to download the app. Once installed, PressMini works offline on your Mac.</p>
         </details>
         <details>
           <summary>What happens to my original files?</summary>
-          <p>Your original files stay exactly as they are. PressMini saves smaller copies, so you can always go back to the originals.</p>
+          <p>PressMini saves smaller copies and leaves your original files untouched.</p>
+        </details>
+        <details>
+          <summary>What files can I compress?</summary>
+          <p>You can compress PDFs up to 10 MB if you can select the text. JPEG images (.jpg or .jpeg) and PNG images can be up to 20 MB each. PressMini doesn’t support animated PNGs.</p>
         </details>
         <details>
           <summary>How many files can I compress at once?</summary>
-          <p>Select up to 50 files at a time. You can mix PDFs and JPEGs, so you can compress your résumé, cover letter, and photo together.</p>
+          <p>You can compress up to 50 files at a time, including any mix of PDF, JPG, and PNG files.</p>
         </details>
         <details>
-          <summary>Will my photos and scans still look clear?</summary>
-          <p>Some details may look less sharp after compression. If you’re preparing a job application, check that names and dates are easy to read before you upload the files.</p>
+          <summary>Will compression affect image quality?</summary>
+          <p>Some details may look less sharp. Before you share a document, check that names, dates, and other small print are easy to read.</p>
         </details>
         <details>
           <summary>Why can’t I compress my PDF?</summary>
@@ -148,7 +166,7 @@
         </details>
         <details>
           <summary>Where can I find my compressed files?</summary>
-          <p>After saving in the app, click Show in Finder to see your copies. If you used Quick Actions in Finder, look in the same folder as each original.</p>
+          <p>After saving in the app, click “Show in Finder” to see your copies. If you used Quick Actions in Finder, look in the same folder as each original.</p>
         </details>
       </div>
     </section>
